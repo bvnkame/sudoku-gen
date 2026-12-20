@@ -13,4 +13,4 @@ pytest -q
 
 ## Why this exists
 
-We write this kind of code for the puzzle games and learning apps at [NabiGame Studio](https://nabigame.com/) (Da Nang, Vietnam). If you want to play rather than read code, our [puzzle apps and games](https://nabigame.com/games.html) are free on Google Play, and the studio blog has [guides for puzzle and training apps](https://nabigame.com/blog.html).
+We write this kind of code for the puzzle games and learning apps at [NabiGame Studio](https://nabigame.com/) (Da Nang, Vietnam). If you want to play rather than read code, our [Sudoku Blossom](https://nabigame.com/g/sudoku-blossom) game and other [puzzle apps](https://nabigame.com/games.html) are free on Google Play, and the studio blog has [guides for puzzle and training apps](https://nabigame.com/blog.html).
